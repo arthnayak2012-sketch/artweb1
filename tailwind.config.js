@@ -1,0 +1,96 @@
+module.exports = {
+  /** @type {import('tailwindcss').Config} */
+  content: [
+    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/components/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    screens: {
+      xs: '420px',
+      sm: '640px',
+      md: '768px',
+      lg: '1024px',
+      xl: '1280px',
+      '2xl': '1536px',
+    },
+    extend: {
+      fontFamily: {
+        manrope: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        primary: {
+          light: '#4d7fe8',
+          DEFAULT: '#1a56db',
+          dark: '#1240a8',
+        },
+        brand: {
+          blue: {
+            5: '#f0f4ff',
+            10: '#e1eaff',
+            20: '#c3d4ff',
+            40: '#87aaff',
+            60: '#4d7fe8',
+            80: '#2563eb',
+            100: '#1a56db',
+            120: '#1240a8',
+            140: '#0d2d7a',
+            160: '#081d52',
+          },
+          red: {
+            5: '#fff5f5',
+            10: '#ffe8e8',
+            20: '#ffd0d0',
+            40: '#ffa0a0',
+            60: '#f87171',
+            80: '#ef4444',
+            100: '#e02424',
+            120: '#b91c1c',
+            140: '#991b1b',
+          },
+        },
+        grey: {
+          5: '#f5f5f5',
+          10: '#ebebeb',
+          20: '#d8d8d8',
+          40: '#b1b1b1',
+          60: '#8a8a8a',
+          80: '#636363',
+          100: '#3c3c3c',
+          120: '#2d2d2d',
+          140: '#242424',
+          160: '#181818',
+        },
+        secondary: {
+          light: '#f8f9fa',
+          DEFAULT: '#e9ecef',
+          dark: '#dee2e6',
+        },
+      },
+      borderRadius: {
+        'r1': '4px',
+        'r2': '8px',
+        'r3': '12px',
+        'r4': '16px',
+        'r5': '20px',
+        'r6': '24px',
+      },
+      boxShadow: {
+        'level1': '0 1px 1px 0 rgba(0,0,0,0.04)',
+        'level2': '0 2px 4px 0 rgba(0,0,0,0.04)',
+        'level3': '0 3px 6px 0 rgba(0,0,0,0.04)',
+        'level4': '0 4px 8px 0 rgba(0,0,0,0.04)',
+        'level5': '0 5px 10px 0 rgba(0,0,0,0.04)',
+        'level6': '0 2px 8px 0 #e0e0e0',
+        'blue': '0 2px 8px 0 rgba(26,86,219,0.35)',
+        'red': '0 2px 8px 0 rgba(224,36,36,0.35)',
+        'accordion': '0px 2px 30px 0px rgba(0,0,0,0.06)',
+      },
+      maxWidth: {
+        'container': '948px',
+        'outer': '1128px',
+      },
+    },
+  },
+  plugins: [],
+};

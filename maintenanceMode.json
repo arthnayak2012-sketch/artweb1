@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "contactPhone": "+91 77778 73333",
+  "contactEmail": "arthmedicalcentre@gmail.com",
+  "contacts": [
+    {
+      "label": "Hospital",
+      "phone": ""
+    },
+    {
+      "label": "Solapse Hospital",
+      "phone": ""
+    },
+    {
+      "label": "Reception",
+      "phone": ""
+    }
+  ],
+  "updatedAt": "2026-10-26T14:44:57.184Z"
+}
